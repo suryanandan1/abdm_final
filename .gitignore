@@ -1,0 +1,34 @@
+# Secrets (keep the .env.example files)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Patient data: database files and uploaded documents
+database/*.db
+database/*.db-*
+backend/uploads/
+
+# HL7 validator + JDK (downloaded by backend/scripts/setup_validator.ps1)
+backend/tools/
+
+# Editor / OS / local Claude settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude
+
+# Patient exports (spreadsheets with patient data)
+exports/

@@ -1,0 +1,74 @@
+# Clinical teal brand with a light/dark toggle (Settings → Appearance).
+# Colours are set here rather than in CSS so every widget picks them up.
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.85rem"
+baseFontSize = 14
+headingFontSizes = ["30px", "24px", "20px", "17px", "15px", "14px"]
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+metricValueFontWeight = 650
+linkUnderline = false
+paddingTop = "2.5rem"
+
+[theme.light]
+primaryColor = "#0F766E"
+linkColor = "#0F766E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F8F8"
+textColor = "#0F1E24"
+borderColor = "#DCE6E8"
+grayColor = "#64748B"
+codeBackgroundColor = "#EEF4F5"
+codeTextColor = "#0F1E24"
+blueColor = "#2563EB"
+greenColor = "#15803D"
+redColor = "#DC2626"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+violetColor = "#7C3AED"
+chartCategoricalColors = ["#0F766E", "#2563EB", "#EA580C", "#7C3AED", "#CA8A04", "#DC2626", "#64748B"]
+dataframeBorderColor = "#DCE6E8"
+dataframeHeaderBackgroundColor = "#F4F8F8"
+
+[theme.dark]
+primaryColor = "#2DD4BF"
+linkColor = "#5EEAD4"
+backgroundColor = "#0B1416"
+secondaryBackgroundColor = "#132124"
+textColor = "#E6EEF0"
+borderColor = "#22363A"
+grayColor = "#94A3B8"
+codeBackgroundColor = "#1A2C30"
+codeTextColor = "#E6EEF0"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#2DD4BF", "#60A5FA", "#FB923C", "#A78BFA", "#FACC15", "#F87171", "#94A3B8"]
+dataframeBorderColor = "#22363A"
+dataframeHeaderBackgroundColor = "#132124"
+dataframeHeaderTextColor = "#E6EEF0"
+
+[theme.light.sidebar]
+backgroundColor = "#F4F8F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F1E24"
+borderColor = "#DCE6E8"
+primaryColor = "#0F766E"
+linkColor = "#0F766E"
+
+[theme.dark.sidebar]
+backgroundColor = "#081012"
+secondaryBackgroundColor = "#132124"
+textColor = "#E6EEF0"
+borderColor = "#22363A"
+primaryColor = "#2DD4BF"
+linkColor = "#5EEAD4"

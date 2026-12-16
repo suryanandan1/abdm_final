@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48">
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#0F766E"/>
+  <path d="M18 13h8v8h8v8h-8v8h-8v-8h-8v-8h8z" fill="#FFFFFF"/>
+  <text x="54" y="31" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F766E">ABDM</text>
+  <text x="117" y="31" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#64748B">Hospital</text>
+</svg>
